@@ -1,1 +1,2 @@
 # house-price-prediction
+This project implements a Machine Learning model to predict house prices based on features such as area, number of bedrooms, bathrooms, stories, and parking. The dataset is preprocessed and used to train a Linear Regression model, which learns the relationship between input features and property prices. The model is evaluated using performance metrics like R² score and mean absolute error, and it can be used to estimate prices for new houses.
